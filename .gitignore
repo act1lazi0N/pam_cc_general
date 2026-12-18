@@ -1,0 +1,31 @@
+# Repo chỉ chứa ứng dụng (app/) và code dữ liệu (tools/).
+# Báo cáo, tài liệu tham khảo, assets sinh ra... không đưa lên.
+/*
+!/.gitignore
+!/README.md
+!/app/
+!/tools/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Môi trường, bí mật
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Kết quả xuất từ app
+*.xlsx
+*.parquet
+exports/
+
+# Hệ điều hành, IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
